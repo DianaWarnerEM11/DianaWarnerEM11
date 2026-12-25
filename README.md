@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello there, I'm DianaWarnerEM11
 
-<!--
-**DianaWarnerEM11/DianaWarnerEM11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer. First, solve the problem. Then write the code.
 
-Here are some ideas to get you started:
+> Machine learning engineer | R. Collecting side projects. Into home labs. Native Romanian, fluent Turkish. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a platform engineer. Runs on caffeine and curiosity. Based in Ann Arbor, MI.
+
+**What do you work with?**
+`Java` · `Haskell` · `TypeScript, React & Node.js` · `Kotlin` · `JavaScript` · `Kotlin & Android`.
+
+**What are you working on right now?**
+Exploring Linux; Learning Elixir and Java; Around Ann Arbor, MI.
+
+**What do you do outside of code?**
+Into notebooks. Collecting hobbies faster than time.
+
+_Thanks for stopping by!_
